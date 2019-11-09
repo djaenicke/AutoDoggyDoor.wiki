@@ -1,0 +1,26 @@
+Welcome to the AutoDoggyDoor wiki!
+
+# About the Project
+The concept for this project was to create a pet door that would allow your pet to exit/enter your home with restrictions. Additionally, the pet door would ensure that unwanted pests couldn't enter through the door.
+
+## Overview
+The system consists of a traditional pet door equipped with a locking mechanism and sensors to allow for smart entry/exit capability. One sensor detects the presence of the pet, while another is configured to notify the system that the pet has entered or exited the pet door. The system also detects certain types of weather conditions via a weather API. Utilizing the pet presence detector, weather information, and the user configurable time schedule, the system decides when it is appropriate to unlock/lock the pet door. The input for the time schedule and other settings is retrieved by the embedded HTTP server.
+
+## How it Works
+### Pet Presence Detection
+The pet presence detector is realized through the use of two Xbee modules. The Xbee modules are used to estimate proximity through RSSI (received signal strength indicator) values. The idea is that one Xbee is mounted within a few inches of the pet door while the other is located on the pet's collar. The Xbee near the door continuously pings the Xbee on the collar and listens for a response. The RSSI associated with the response is then used to estimate distance through the [inverse square law](https://en.wikipedia.org/wiki/Inverse-square_law). To mitigate the risk of pests entering the home, the door remains locked whenever the pet is away from the door.
+
+### Pet Entry/Exit Detection
+While the proximity estimation can determine if the pet is close, it can't determine if the pet passed through the door. To determine entry/exit, an HCSR04 ultrasonic sensor is located on the inside of the door facing downward. Using a filtering algorithm, the software can determine when the pet passes through the door, and therefore, know if the pet is inside or outside.
+
+### Weather Monitor
+Anyone with a pet knows that cleaning muddy paw prints off the carpet isn't a good time. To mitigate this issue, the system is capable of determining the weather conditions in the user's area. This is done through HTTP requests to the OpenWeatherMap weather API. Once the user has configured their location by entering their ZIP code into the embedded web server, the weather conditions for their area can be determined. If there is rain in their area, the door will lock the pet inside.
+
+### Time Schedule
+Most people don't want their pet to be outside while they're sleeping or away. To make this possible, the user can configure restricted times for each day of the week through the embedded HTTP server. During these times, the door will remained locked forcing the dock to stay inside.
+
+### Allowing the Pet Inside
+As mentioned, it is important for the software to know if the pet is inside or outside. In the case that it is inside, locking the door through one of the restrictions is always fine. However, if the pet is outside, the pet must be able to re-enter the home no matter the restrictions.
+
+
+
