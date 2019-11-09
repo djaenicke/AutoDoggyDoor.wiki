@@ -22,5 +22,34 @@ Most people don't want their pet to be outside while they're sleeping or away. T
 ### Allowing the Pet Inside
 As mentioned, it is important for the software to know if the pet is inside or outside. In the case that it is inside, locking the door through one of the restrictions is always fine. However, if the pet is outside, the pet must be able to re-enter the home no matter the restrictions.
 
+## Components
+### SW
+SW Development Tools:
+* MCUXpresso IDE 10.3.0_2200
+* Arduino Sketch Editor
+
+Embedded OS, Middleware, and SDK drivers:
+* Amazon FreeRTOS 10.0.1
+* lwip v2.1.x
+* Clock v2.1.0
+* Common v2.0.1
+* Enet v2.2.3
+* Ftm 2.1.0
+* Gpio 2.3.1
+* Port 2.1.0
+* Rtc 2.1.0
+* Sim 2.1.0
+* Smc 2.0.4
+* Uart 2.1.6
+
+Web APIs:
+* [Time](http://worldtimeapi.org/)
+* [Weather](https://openweathermap.org/api)
+
+Libraries:
+* [cJSON](https://github.com/DaveGamble/cJSON)
+* [xbee ansic](https://github.com/digidotcom/xbee_ansic_library)
+
+
 
 
