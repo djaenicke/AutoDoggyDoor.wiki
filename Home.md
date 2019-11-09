@@ -50,7 +50,7 @@ Libraries:
 * [cJSON](https://github.com/DaveGamble/cJSON)
 * [xbee ansic](https://github.com/digidotcom/xbee_ansic_library)
 
-### SW
+### HW
 * FRDM K64F: https://www.nxp.com/docs/en/data-sheet/K64P144M120SF5.pdf
 * Linear Actuator: https://www.amazon.com/uxcell-Push-Frame-Solenoid-Electromagnet/dp/B07CTN813P
 * Xbee RF Module: 
