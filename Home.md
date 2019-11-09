@@ -23,9 +23,12 @@ Most people don't want their pet to be outside while they're sleeping or away. T
 As mentioned, it is important for the software to know if the pet is inside or outside. In the case that it is inside, locking the door through one of the restrictions is always fine. However, if the pet is outside, the pet must be able to re-enter the home no matter the restrictions.
 
 ## Photos
-![](https://drive.google.com/file/d/1nzc1G5crAyaoSo74oktByRunU8ffctq2/view?usp=sharing)
+* [HW-1](https://drive.google.com/file/d/1nzc1G5crAyaoSo74oktByRunU8ffctq2/view?usp=sharing)
+* [HW-2](https://drive.google.com/file/d/17pjgnftMJU3Ce1IeZkkTHvF7BteZAL5W/view?usp=sharing)
+* [HW-3](https://drive.google.com/file/d/1g6bfe3BCL0M5EWPMAPwOkwTMed0nm_rQ/view?usp=sharing)
 
 ## Demo
+[Operation overview](https://drive.google.com/file/d/1Ky8zYDxNp7qO7Ar2_B8QZJFUE8BPnF5T/view?usp=sharing)
 
 ## Components
 ### SW
