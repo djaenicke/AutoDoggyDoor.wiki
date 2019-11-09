@@ -53,9 +53,9 @@ Libraries:
 ### HW
 * FRDM K64F: https://www.nxp.com/docs/en/data-sheet/K64P144M120SF5.pdf
 * Linear Actuator: https://www.amazon.com/uxcell-Push-Frame-Solenoid-Electromagnet/dp/B07CTN813P
-* Xbee RF Module: 
+* Xbee RF Module: https://www.sparkfun.com/datasheets/Wireless/Zigbee/XBee-Datasheet.pdf
 * Ultrasonic Sensor: https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf
-* MOSFET FQP30N06L: 
+* MOSFET FQP30N06L: https://cdn.sparkfun.com/datasheets/Components/General/FQP30N06L.pdf
 * Arduino Uno: https://store.arduino.cc/usa/arduino-uno-rev3
 * Xbee Arduino Shield: https://www.sparkfun.com/products/12847
 
